@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Mobile Web Test Suite">
+    <test name="Appium Mobile Tests">
+        <classes>
+            <class name="com.automation.tests.mobile.MobileStoreTest"/>
+        </classes>
+    </test>
+</suite>
